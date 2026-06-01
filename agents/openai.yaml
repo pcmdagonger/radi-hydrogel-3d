@@ -1,0 +1,4 @@
+interface:
+  display_name: "Radi Hydrogel 3D"
+  short_description: "Build COMSOL 3D radiative evaporative hydrogel simulations."
+  default_prompt: "Use $radi-hydrogel-3d to build, debug, and validate a COMSOL 3D radiative evaporative hydrogel heat-moisture simulation."
